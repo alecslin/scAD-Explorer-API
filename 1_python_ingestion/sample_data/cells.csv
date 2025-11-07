@@ -1,0 +1,11 @@
+cell_id,patient_id,diagnosis,cell_type,umap_1,umap_2
+cell_001,P01,AD,Microglia,10.1,-5.2
+cell_002,P01,AD,Neuron,1.5,8.9
+cell_003,P01,AD,Microglia,11.2,-4.8
+cell_004,C01,Control,Neuron,2.1,9.1
+cell_005,C01,Control,Astrocyte,7.3,3.3
+cell_006,P02,AD,Neuron,1.8,9.0
+cell_007,P02,AD,Astrocyte,6.9,2.9
+cell_008,C02,Control,Microglia,10.5,-5.0
+cell_009,C02,Control,Astrocyte,7.0,3.1
+cell_010,P01,AD,Microglia,10.9,-5.1

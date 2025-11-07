@@ -1,0 +1,6 @@
+gene_name,comparison,log2_fold_change,p_value_adj
+APOE,Microglia_AD_vs_Control,1.85,0.0001
+TREM2,Microglia_AD_vs_Control,1.22,0.0005
+APP,Neuron_AD_vs_Control,0.95,0.002
+GFAP,Astrocyte_AD_vs_Control,2.10,0.00001
+APOE,Neuron_AD_vs_Control,0.15,0.34
